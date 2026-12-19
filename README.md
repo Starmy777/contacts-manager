@@ -51,3 +51,4 @@ Optional dark mode, advanced sorting and golden tests.
 - Local changes persist on the device.
 - Offline search is limited to cached contacts.
 - Synchronization runs while the application is open.
+- Synchronization runs while the application is open.
